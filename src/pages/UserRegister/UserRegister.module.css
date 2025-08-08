@@ -1,0 +1,72 @@
+/* עוטף את כל העמוד וממרכז את הטופס */
+.container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;  /* ממרכז אופקית */
+  align-items: center;      /* ממרכז אנכית */
+  background-color: #f0f4f8;
+  direction: rtl;
+}
+
+/* כרטיס הטופס */
+.form {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* כותרת */
+.title {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* הודעת הצלחה */
+.message {
+  text-align: center;
+  color: green;
+  font-size: 0.95rem;
+}
+
+/* הודעות שגיאה / אזהרה */
+.warning {
+  color: red;
+  font-size: 0.9rem;
+  margin: -0.5rem 0 0.5rem;
+}
+
+/* שדות קלט */
+input {
+  padding: 0.6rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* כפתור */
+button {
+  padding: 0.7rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover:enabled {
+  background-color: #0056b3;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}

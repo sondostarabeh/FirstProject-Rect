@@ -1,0 +1,19 @@
+.container {
+    padding: 100px 24px 24px; /* מרווח מה-Header הקבוע */
+    direction: rtl;
+  }
+  
+  .title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 32px;
+    color: #0077cc;
+  }
+  
+  .cardsWrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+  }
+  

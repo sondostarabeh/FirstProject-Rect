@@ -1,0 +1,77 @@
+.card {
+  background-color: #f0f9f5;
+  border: 1px solid #b2dfdb;
+  border-radius: 12px;
+  padding: 1.2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  direction: rtl;
+  text-align: right;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: scale(1.01);
+}
+
+.image {
+  width: 100%;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 0.8rem;
+}
+
+.title {
+  font-size: 1.3rem;
+  color: #2c5c2c;
+  margin-bottom: 0.5rem;
+}
+
+.summary {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 1rem;
+}
+
+.toggleBtn {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  align-self: flex-start;
+}
+
+.toggleBtn:hover {
+  background-color: #388e3c;
+}
+
+.expandedContent {
+  margin-top: 1rem;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 0.5rem;
+}
+
+.gallery img {
+  width: 160px; /* או כל גודל שמתאים לך */
+  height: auto; /* שומר על פרופורציות */
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,52 @@
+.header {
+  display: flex;               /* הפיכת ה-header למיכל flex */
+  justify-content: space-between; /* מרחיק בין הלוגו לתפריט */
+  align-items: center;         /* יישור אנכי למרכז */
+  width: 100%;                 /* תופס את כל רוחב הדף */
+  padding: 0 24px;
+  box-sizing: border-box;
+  height: 70px;
+  background-color: #00cc7e9a;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  direction: rtl;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.logo {
+  /* לוגו משקל קבוע או מינימלי */
+  flex-shrink: 0; /* לא יתכווץ */
+}
+
+.logo a {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;      /* תפריט גם ב-flex */
+  gap: 20px;
+  flex-grow: 1;       /* תופס את כל הרוחב שנותר */
+  justify-content: flex-start; /* או center, לפי רצונך */
+  align-items: center;
+}
+
+/* אם רוצים שהתפריט יתפוס את כל השורה מימין, אפשר גם: */
+/* justify-content: space-between; */
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav a:hover {
+  color: #cde9ff;
+}
